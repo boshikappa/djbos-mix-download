@@ -185,6 +185,22 @@
   .foot .brand div small{display:block;color:var(--faint);font-size:11.5px;margin-top:2px}
   .foot .legal{font-size:11.5px;color:var(--faint)}
 
+  /* ---------- 客服 ---------- */
+  .support{
+    display:flex;align-items:center;gap:36px;flex-wrap:wrap;
+    background:linear-gradient(180deg,var(--panel-raised),var(--panel));
+    border:1px solid var(--border);border-radius:18px;padding:30px 34px;
+  }
+  .support .txt{flex:1;min-width:260px}
+  .support h2{font-size:22px;letter-spacing:-.2px}
+  .support p{margin-top:10px;font-size:13.5px;color:var(--muted);max-width:470px}
+  .support .items{margin-top:16px;display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--faint)}
+  .support .items span::before{content:"·";color:var(--accent);margin-right:6px;font-weight:700}
+  .qr{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .qr-frame{background:#fff;padding:10px;border-radius:14px;box-shadow:0 16px 40px -18px rgba(0,0,0,.9)}
+  .qr-frame img{width:168px;height:168px;display:block;border-radius:6px}
+  .qr small{font-size:11.5px;color:var(--muted)}
+
   @media (max-width:900px){
     .hero .wrap{grid-template-columns:1fr;gap:34px}
     h1{font-size:34px}
@@ -212,6 +228,7 @@
       <a href="#download">下载</a>
       <a href="#install">安装说明</a>
       <a href="#faq">常见问题</a>
+      <a href="#support">联系客服</a>
     </nav>
     <a class="btn btn-primary" href="#download">立即下载</a>
   </div>
@@ -449,6 +466,26 @@
         <summary>支持哪些音频格式？</summary>
         <p>常见格式均可导入（MP3 / WAV / AIFF / FLAC / M4A 等）；导出支持 MP3 与 WAV。</p>
       </details>
+    </div>
+  </div>
+</section>
+
+<section id="support">
+  <div class="wrap">
+    <div class="support">
+      <div class="txt">
+        <h2>购买激活码 / 技术支持</h2>
+        <p>扫码添加客服微信，获取激活码、版本更新与一对一使用指导。遇到打不开、头鼓定位不准、拼接对不齐等问题，也可以直接把录屏或截图发给我们。</p>
+        <div class="items">
+          <span>激活码购买</span>
+          <span>安装问题排查</span>
+          <span>新版本推送</span>
+        </div>
+      </div>
+      <div class="qr">
+        <div class="qr-frame"><img src="assets/wechat-qr.jpg" alt="客服微信二维码"></div>
+        <small>微信扫码添加客服</small>
+      </div>
     </div>
   </div>
 </section>
